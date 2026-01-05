@@ -1,0 +1,30 @@
+{
+  "name": "vattendserver",
+  "version": "1.0.0",
+  "description": "server side for vattend application",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node app.js"
+  },
+  "author": "Saket Aryan",
+  "license": "ISC",
+  "engines": {
+    "node": "16.17.1"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "express-validator": "^6.14.2",
+    "jsonwebtoken": "^8.5.1",
+    "leaflet": "^1.9.3",
+    "md5": "^2.3.0",
+    "mongoose": "^6.6.5",
+    "qrcode": "^1.5.1"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.20"
+  }
+}
